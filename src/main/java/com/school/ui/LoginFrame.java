@@ -92,6 +92,11 @@ public class LoginFrame extends JFrame {
                     new FinanceDashboard(user).setVisible(true);
                     dispose();
                     break;
+                case "TRANSPORT":
+                case "TRANSPORT_MANAGER":
+                    new TransportDashboard(user).setVisible(true);
+                    dispose();
+                    break;
                 default:
                     JOptionPane.showMessageDialog(
                             this,
